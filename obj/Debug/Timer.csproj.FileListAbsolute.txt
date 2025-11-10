@@ -1,0 +1,10 @@
+F:\2025\Programacion\Timer\bin\Debug\Timer.exe.config
+F:\2025\Programacion\Timer\bin\Debug\Timer.exe
+F:\2025\Programacion\Timer\bin\Debug\Timer.pdb
+F:\2025\Programacion\Timer\obj\Debug\Timer.csproj.AssemblyReference.cache
+F:\2025\Programacion\Timer\obj\Debug\Timer.Form1.resources
+F:\2025\Programacion\Timer\obj\Debug\Timer.Properties.Resources.resources
+F:\2025\Programacion\Timer\obj\Debug\Timer.csproj.GenerateResource.cache
+F:\2025\Programacion\Timer\obj\Debug\Timer.csproj.CoreCompileInputs.cache
+F:\2025\Programacion\Timer\obj\Debug\Timer.exe
+F:\2025\Programacion\Timer\obj\Debug\Timer.pdb
